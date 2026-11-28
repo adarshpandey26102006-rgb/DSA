@@ -566,13 +566,17 @@ int main()
 
 
 
-int a=3;
-cout<<(a&1);
 
 
 
 
 
+
+
+    int a;
+    cin>>a;
+    int b = a++;
+    cout<<b<<endl;
 
 
 
