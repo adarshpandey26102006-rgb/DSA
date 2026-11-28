@@ -15,6 +15,8 @@ int main(){
 
 
 
+int n = 90;
+
 
 
 

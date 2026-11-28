@@ -570,15 +570,22 @@ int main()
 
 
 
+    // int n = 100;
+    // int i=1;
+    // while (i<=n){
+    //     if(i%2 == 0){
+    //         cout<<i<<endl;
+    //     }
+    //     i++;
+    // }
+    
 
-
-
-    int a;
-    cin>>a;
-    int b = a++;
-    cout<<b<<endl;
-
-
+    // int n = 10;
+    // int i = 1;
+    // do{
+    //     cout<<i<<endl;;
+    //     i++;
+    // }while(i<=n); 
 
 
 
