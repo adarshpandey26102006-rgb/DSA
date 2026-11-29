@@ -1,17 +1,18 @@
-
 #include<iostream>
 using namespace std;
-    
-int main() {
-	// int a = 23;
-    // cout<<a<<endl; 
-    // int size = sizeof(a);
-    // float f = 249.37;
-    // cout<< f <<endl;
-    // int si = sizeof(f);
-    char ch = 'a';
-    cout<<sizeof(ch)<<endl;
-    // cout<<"size of a is: "<<si<<endl;
-    // cout<<"size of a is: "<<size<<endl;
+// int main(){
+//     int n;
+//     cin>>n;
+//     if(n>=100 && 999>=n){
+//         cout<<"three digit postive number";
+//     }
+//     else if(n <= -100 && n >= -999){
+//         cout<<"three digit negative number";
+//     }
+//     else{
+//         cout<<"not a three digit number";
+//     }
 
-}
+// }  
+
+
