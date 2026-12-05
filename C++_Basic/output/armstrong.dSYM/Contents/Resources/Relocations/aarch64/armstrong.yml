@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/adarshpandey/DSA/DSA_C++/C++_Basic/output/armstrong'
+relocations:     []
+...
