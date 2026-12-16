@@ -56,8 +56,16 @@ using namespace std;
 
 
 
+int Max(vector<int>& arr){
 
+}
+int main(){
+    vector<int> arr;
+    for(int i=0; i<arr.size(); i++){
+        cin>>arr[i];
+    }
 
+}
 
 
 
