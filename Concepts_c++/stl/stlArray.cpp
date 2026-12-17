@@ -1,0 +1,13 @@
+#include<iostream>
+#include<array>
+using namespace std;
+int main(){
+    int basic[3] = {1,2,3};
+    array<int,4> a = {1,2,3,4};
+    int size = a.size();
+    cout<<size<<endl;
+    for(int i=0; i<size; i++){
+        cout<<a[i]<<endl;
+    }
+    cout<<a.at(1);
+}
